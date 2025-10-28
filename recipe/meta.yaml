@@ -1,5 +1,5 @@
 {% set name = "rocminfo" %}
-{% set version = "6.3.3" %}
+{% set version = "7.0.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/RadeonOpenCompute/rocminfo/archive/rocm-{{ version }}.tar.gz
-  sha256: 08390b2babe6dc832887098c5d3a5253d655430a18751f3446a56c7422b26dd2
+  sha256: 06098e7fa92c618ecd042dca3c980f270617f2085b93d1465a4b7e7cc4d12661
 
 build:
   number: 0
