@@ -22,6 +22,7 @@ requirements:
     - cmake
     - make
   host:
+    - rocm-core {{ version }}
     - numactl
     - rocr-runtime {{ version }}
   run:
